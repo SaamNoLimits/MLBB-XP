@@ -1,0 +1,130 @@
+Rank,Hero Name,Win Rate,Pick Rate,Ban Rate,Role,Lane,Specialty,Counter,Tier
+1,Lolita,57.47%,0.16%,3.96%,Support/Tank,Roam,Guard/Crowd Control,Esmeralda/Yve/Zhuxin/Aurora/Kadita,B
+2,Natan,57.30%,0.91%,19.27%,Marksman,Gold Lane,Burst/Magic Damage,Karina/Wanwan/Lolita/Arlott/Nolan/Rafaela/Natalia/Chou/Cyclops/Kaja,SS
+3,Floryn,56.96%,1.15%,42.48%,Support,Roam,Poke/Guard,Lolita/Yin/Franco/Ixia/Nolan/Eudora/Yve,SS
+4,Irithel,56.06%,1.24%,5.67%,Marksman,Gold Lane,Finisher/Burst,Brody/Eudora/Miya/Harith/Bruno/Fredrinn/Saber,S
+5,Alice,54.73%,0.28%,1.75%,Mage/Tank,Exp Lane/Jungle,Charge/Regen,Karrie/Angela/Aulus/Nolan/Freya/Harley/Rafaela/Diggie/Khaleed/Yve,A
+6,Alucard,54.45%,1.45%,8.66%,Fighter/Assassin,Jungle,Chase/Damage,Barats/Fredrinn/Phoveus/Melissa,S
+7,Wanwan,54.36%,0.69%,57.45%,Marksman,Gold Lane,Finisher/Burst,Phoveus/Cyclops/Bruno/Faramis,SS
+8,Diggie,54.32%,0.23%,17.75%,Support,Roam,Guard/Poke,Estes/Layla/Sun/Fanny/Freya/Hanzo,S
+9,Masha,54.19%,0.10%,0.13%,Fighter/Tank,Exp Lane,Push/Damage,Freya/Sun/Argus/Popol and Kupa/Ruby/Chip,B
+10,Gloo,54.13%,0.46%,23.36%,Tank,Exp Lane/Roam,Regen/Control,Faramis/Moskov/Ruby/Wanwan/Fanny/Alice/Ling/Masha,S
+11,Argus,54.06%,0.49%,6.04%,Fighter,Exp Lane,Charge/Burst,Ruby/Esmeralda/Lapu-Lapu/Barats/Terizla/Uranus/Mathilda/Valentina,A
+12,Aulus,53.53%,0.22%,0.29%,Fighter,Jungle,Damage/Crowd Control,Valentina/Baxia/Atlas/Nolan,C
+13,Popol and Kupa,53.51%,0.49%,1.01%,Marksman,Jungle/Gold Lane,Push/Burst,Carmilla/Hanabi/Atlas/Sun,B
+14,Sun,53.51%,1.54%,14.12%,Fighter,Exp Lane/Jungle,Push/Damage,Ruby/Alucard/Aldous/Silvanna/Melissa/Faramis/Kimmy/Natan,A
+15,Yve,53.42%,0.21%,0.61%,Mage,Mid Lane,Poke/Burst,Masha/Zhask/Hayabusa/Wanwan/Hanzo/Freya,B
+16,Melissa,53.23%,0.66%,2.19%,Marksman,Gold Lane,Finisher/Damage,Belerick,B
+17,Gord,53.07%,0.56%,0.29%,Mage,Mid Lane,Poke/Burst,Hanzo/Natalia/Ling/Fanny/Benedetta/Helcurt/Aldous/Joy,C
+18,Cici,53.00%,1.39%,13.57%,Fighter,Exp Lane,Damage/Regen,X.Borg/Estes/Sun/Aamon/Masha,S
+19,Minotaur,52.98%,0.31%,0.92%,Tank/Support,Roam,Crowd Control,Alice,B
+20,Kadita,52.92%,0.89%,2.97%,Mage/Assassin,Mid Lane,Burst/Charge,Balmond/Valentina/Faramis/Wanwan,A
+21,Ruby,52.91%,0.60%,0.99%,Fighter,Exp Lane,Crowd Control/Regen,X.Borg/Balmond/Barats/Phoveus,B
+22,Baxia,52.65%,0.28%,1.05%,Tank,Jungle,Support/Damage,X.Borg/Fanny/Lolita/Xavier/Chang'e,A
+23,Rafaela,52.50%,0.51%,24.28%,Support,Roam,Regen/Guard,Odette,A
+24,Carmilla,52.49%,0.51%,2.19%,Support/Tank,Roam,Crowd Control/Damage,Valentina/X.Borg/Angela/Benedetta/Mathilda/Diggie/Natalia/Novaria/Hanzo/Faramis,B
+25,Hanabi,52.43%,2.77%,4.82%,Marksman,Gold Lane,Finisher/Damage,Lolita/Wanwan/Esmeralda/Beatrix/Belerick,B
+26,Terizla,52.43%,0.38%,0.63%,Fighter/Tank,Exp Lane,Burst/Crowd Control,X.Borg/Xavier/Alice/Lylia/Karrie/Diggie,C
+27,Roger,52.22%,0.95%,1.16%,Fighter/Marksman,Jungle,Finisher/Burst,Baxia,B
+28,Aamon,52.15%,1.08%,34.59%,Assassin,Jungle,Chase/Magic Damage,Gloo/Lolita/Silvanna/Odette/Zhuxin/Gusion/Sun,S
+29,Fredrinn,52.03%,0.67%,8.61%,Fighter/Tank,Jungle,Damage/Chase,Valir/Karrie/X.Borg/Hanzo/Gord,S
+30,Xavier,51.98%,0.73%,0.30%,Mage,Mid Lane,Damage/Burst,Natalia/Lolita/Aldous,B
+31,Gatotkaca,51.81%,1.75%,2.71%,Tank/Fighter,Roam/Exp Lane,Crowd Control/Burst,Lesley/X.Borg/Aldous/Balmond/Mathilda/Alpha/Angela/Diggie/Alice/Natan,B
+32,Belerick,51.77%,1.06%,10.20%,Tank,Roam,Crowd Control/Regen,Lesley/Xavier/Estes/Natalia,A
+33,Lapu-Lapu,51.67%,0.86%,4.92%,Fighter,Exp Lane,Chase/Burst,Esmeralda/Novaria/Alice,A
+34,Uranus,51.55%,0.63%,7.47%,Tank,Exp Lane,Regen,Alice/Angela/Dyrroth,A
+35,Edith,51.47%,0.22%,0.13%,Tank/Marksman,Exp Lane/Roam,Control/Burst,Lolita/Sun/Gord,C
+36,Vexana,51.43%,1.62%,1.18%,Mage,Mid Lane,Poke/Control,Benedetta/X.Borg,B
+37,Zhuxin,51.24%,0.31%,5.12%,Mage,Mid Lane,Damage/Crowd Control,Diggie/Zhask/Faramis/Belerick/Baxia/Hayabusa/Popol and Kupa/Xavier/Bruno/Valentina,B
+38,Silvanna,51.21%,0.47%,0.24%,Fighter,Exp Lane,Initiator/Magic Damage,Barats/Wanwan/Masha/Lukas/Thamuz/Terizla,D
+39,Khaleed,51.15%,0.26%,0.14%,Fighter,Exp Lane/Roam,Damage/Regen,Phoveus/Faramis,C
+40,Kagura,51.14%,0.61%,0.94%,Mage,Mid Lane,Poke/Finisher,Valentina/Faramis/Freya/Phoveus,B
+41,Kaja,51.11%,0.09%,0.20%,Support/Fighter,Roam,Control/Charge,Hanzo/Freya/Layla,C
+42,Cyclops,51.05%,0.73%,0.32%,Mage,Mid Lane,Damage/Control,Lolita/Estes/Layla/Barats/Ixia,C
+43,Ixia,51.01%,0.83%,1.72%,Marksman,Gold Lane,Finisher/Damage,Wanwan/Hanzo/Kadita/Granger/Atlas/Claude/Benedetta/Moskov/Natalia/Nolan,B
+44,Khufra,50.98%,0.32%,2.83%,Tank,Roam,Initiator/Crowd Control,Alice/Diggie/Faramis,B
+45,Bane,50.95%,0.28%,0.17%,Fighter/Mage,Jungle/Exp Lane,Push/Burst,Lolita/Nolan/Helcurt/Hanzo,C
+46,Estes,50.95%,0.75%,28.72%,Support,Roam,Regen/Guard,Freya/Atlas/Ixia/Yin,S
+47,Brody,50.90%,0.64%,0.73%,Marksman,Gold Lane,Burst/Finisher,Barats/Hanzo/Sun,B
+48,Angela,50.86%,1.94%,10.03%,Support,Roam,Guard/Support,Zilong,S
+49,Moskov,50.86%,1.27%,0.77%,Marksman,Gold Lane,Finisher/Chase,Hanabi/Cyclops/Miya/Eudora/Karina,B
+50,Helcurt,50.78%,0.56%,3.22%,Assassin,Jungle,Push/Burst,Karina/Natalia,B
+51,Hanzo,50.74%,0.40%,12.16%,Assassin,Jungle,Poke/Burst,Natalia/Ling/Wanwan/Sun/Kimmy,A
+52,Minsitthar,50.69%,0.69%,6.02%,Fighter,Exp Lane/Roam,Initiator/Crowd Control,Argus,A
+53,Bruno,50.66%,0.38%,0.17%,Marksman,Gold Lane,Finisher/Burst,Lesley/Barats/Lolita,C
+54,Benedetta,50.63%,0.42%,0.47%,Assassin/Fighter,Exp Lane,Chase/Burst,Cici/Phoveus,C
+55,Grock,50.63%,0.86%,44.58%,Tank/Fighter,Roam,Crowd Control/Initiator,Alice/Esmeralda/Uranus/Angela,S
+56,Yu Zhong,50.63%,0.75%,4.76%,Fighter,Exp Lane,Regen/Damage,Masha/Diggie/Wanwan/Freya/Harith,A
+57,Atlas,50.61%,0.36%,4.49%,Tank,Roam,Crowd Control/Initiator,Valentina/Wanwan/Diggie/Alice/Ling/Lancelot,C
+58,Chang'e,50.58%,2.11%,7.21%,Mage,Mid Lane,Poke/Burst,Lolita/Baxia,A
+59,Julian,50.55%,1.25%,6.90%,Assassin/Fighter,Jungle,Chase/Magic Damage,Baxia/Minsitthar/Guinevere/Gord,A
+60,Kimmy,50.49%,0.97%,4.81%,Marksman/Mage,Gold Lane/Mid Lane,Damage/Magic Damage,Lolita/Karina/Baxia/Belerick,A
+61,Yi Sun-shin,50.42%,0.77%,58.75%,Assassin/Marksman,Jungle,Finisher/Chase,Lolita/Karina/Esmeralda/Uranus,SS
+62,Cecilion,50.32%,1.04%,0.66%,Mage,Mid Lane,Poke/Burst,Hanzo/Hayabusa/Ixia/Alice,C
+63,Odette,50.32%,0.68%,0.43%,Mage,Mid Lane,Burst/Poke,Barats/Vale/Argus,C
+64,Phoveus,50.30%,0.77%,5.20%,Fighter,Exp Lane,Regen/Damage,Baxia/X.Borg/Minsitthar/Alpha,A
+65,Natalia,50.25%,0.32%,1.52%,Assassin,Jungle/Roam,Chase/Finisher,Saber/Cyclops/Eudora/Karina,C
+66,Akai,50.21%,0.46%,1.56%,Tank,Roam,Guard/Crowd Control,Karrie/Cici/Hanabi/Balmond/Alice/Esmeralda/Xavier/Kaja/Valentina/Cyclops,C
+67,Saber,50.12%,0.89%,26.11%,Assassin,Jungle/Roam,Charge/Finisher,Balmond/Barats/Miya/Sun/Masha,A
+68,Zhask,50.02%,0.34%,0.69%,Mage,Mid Lane,Chase/Damage,Baxia/Belerick/Zhask,C
+69,Guinevere,49.95%,0.72%,1.38%,Fighter,Exp Lane,Burst/Magic Damage,Wanwan/Masha/Argus/Khufra,B
+70,Layla,49.95%,1.94%,3.82%,Marksman,Gold Lane,Finisher/Damage,Sun/Atlas/Helcurt/Johnson,B
+71,Lunox,49.89%,0.34%,0.27%,Mage,Mid Lane,Burst/Damage,Barats/Freya/Kaja,C
+72,Pharsa,49.88%,1.60%,3.40%,Mage,Mid Lane,Burst/Poke,Natalia,A
+73,Hylos,49.87%,0.51%,2.77%,Tank,Roam,Guard/Initiator,X.Borg/Cici/Kimmy/Xavier,C
+74,Valir,49.81%,0.74%,1.00%,Mage,Mid Lane,Damage/Guard,Benedetta/X.Borg,C
+75,Hilda,49.77%,0.45%,0.69%,Fighter/Tank,Roam/Exp Lane,Damage/Regen,Esmeralda/Aamon,C
+76,Vale,49.77%,0.77%,0.52%,Mage,Mid Lane,Burst/Crowd Control,Lapu-Lapu/Hylos/Gloo/Terizla,D
+77,Beatrix,49.76%,0.75%,0.52%,Marksman,Gold Lane,Finisher/Damage,Lesley/Cici/Xavier/Hanzo/Natalia,C
+78,Clint,49.74%,0.71%,0.79%,Marksman,Gold Lane,Finisher/Burst,Lesley/Layla/Fanny,C
+79,Johnson,49.69%,0.87%,3.30%,Tank/Support,Roam,Support/Crowd Control,Alice/Gloo/Balmond/Kadita,B
+80,Hayabusa,49.64%,1.20%,52.86%,Assassin,Jungle,Chase/Burst,Popol and Kupa/Eudora/Sun/Saber,SS
+81,Badang,49.57%,1.79%,7.81%,Fighter,Exp Lane/Roam,Charge/Burst,Diggie/Baxia/Phoveus,S
+82,Leomord,49.51%,0.16%,0.12%,Fighter,Jungle,Chase/Burst,Novaria/Alice,D
+83,Eudora,49.47%,0.84%,4.14%,Mage,Mid Lane,Control/Burst,Barats/Atlas/Sun/Fredrinn,B
+84,Faramis,49.35%,0.06%,0.34%,Support/Mage,Mid Lane,Guard/Charge,Alice/Freya/Estes/Fredrinn,C
+85,Miya,49.29%,1.98%,2.72%,Marksman,Gold Lane,Finisher/Damage,Belerick/Barats/Gatotkaca/Thamuz/Terizla,C
+86,Zetian,49.15%,1.00%,14.40%,Mage,Mid Lane,Damage/Crowd Control,Baxia/Harith,A
+87,X.Borg,49.10%,0.91%,5.19%,Fighter,Exp Lane,Regen/Burst,Benedetta/Zilong/Paquito/Valentina,A
+88,Gusion,49.04%,1.46%,3.62%,Assassin,Jungle/Mid Lane,Burst/Magic Damage,Lolita/Masha/Eudora,A
+89,Barats,49.02%,0.09%,0.11%,Tank/Fighter,Jungle,Damage/Crowd Control,X.Borg/Gord/Yve/Karrie/Balmond,D
+90,Thamuz,48.99%,0.45%,0.50%,Fighter,Exp Lane,Chase/Damage,Baxia/X.Borg/Cici,D
+91,Luo Yi,48.92%,0.26%,0.15%,Mage,Mid Lane,Support/Crowd Control,Novaria/Joy,D
+92,Zilong,48.92%,1.22%,1.11%,Fighter/Assassin,Exp Lane,Chase/Damage,Karina/Eudora/Silvanna/Lukas,C
+93,Lylia,48.80%,0.42%,0.40%,Mage,Mid Lane,Push/Damage,Novaria/Joy,D
+94,Nolan,48.79%,0.26%,0.39%,Assassin,Jungle,Chase/Burst,Natalia/Saber/Hilda/Hayabusa/Khaleed,C
+95,Aurora,48.74%,0.35%,0.22%,Mage,Mid Lane,Crowd Control/Poke,Valentina/Diggie/Lancelot,D
+96,Alpha,48.69%,1.90%,2.43%,Fighter,Jungle/Exp Lane,Charge/Damage,Benedetta/Diggie,C
+97,Lancelot,48.69%,1.55%,48.96%,Assassin,Jungle,Chase/Burst,Estes/Angela,SS
+98,Harley,48.68%,0.55%,3.79%,Assassin/Mage,Jungle,Burst/Poke,Popol and Kupa/Eudora/Sun/Lolita/Saber/Natalia,C
+99,Yin,48.66%,0.74%,7.64%,Fighter/Assassin,Jungle/Exp Lane,Burst/Control,Wanwan/Esmeralda/Uranus,B
+100,Freya,48.64%,0.31%,1.35%,Fighter,Exp Lane/Jungle,Chase/Damage,Minsitthar/Esmeralda/Valir/Barats/Franco/Jawhead,A
+101,Kalea,48.63%,0.51%,18.16%,Support/Fighter,Roam,Control/Regen,Balmond/Faramis/Hanzo/Phoveus/Bane/Hanabi,S
+102,Lukas,48.19%,0.42%,3.79%,Fighter,Exp Lane/Jungle,Regen/Damage,X.Borg/Baxia/Phoveus/Barats/Balmond/Kaja,B
+103,Esmeralda,48.16%,0.68%,1.20%,Tank/Mage,Exp Lane,Regen/Mixed Damage,Alice/Dyrroth/Estes/Fredrinn,C
+104,Jawhead,48.12%,0.46%,0.31%,Fighter,Roam/Exp Lane,Charge/Burst,Sun/Gloo/Esmeralda/Aamon,D
+105,Novaria,48.12%,0.60%,0.39%,Mage,Mid Lane,Burst/Poke,Natalia/Aldous/Angela/Zilong,C
+106,Arlott,47.83%,1.03%,12.53%,Fighter/Assassin,Exp Lane,Charge/Burst,Phoveus,S
+107,Aldous,47.66%,0.57%,1.01%,Fighter,Exp Lane,Burst/Support,Esmeralda/Melissa/Lukas/Aulus/Karina/Cici/Cyclops/Masha/Angela/Estes,D
+108,Ling,47.62%,0.63%,1.55%,Assassin,Jungle,Chase/Burst,Natalia,C
+109,Suyou,47.34%,0.32%,0.66%,Assassin/Fighter,Jungle,Chase/Burst,Gusion/Aamon/Uranus/Joy,D
+110,Dyrroth,47.23%,1.31%,1.26%,Fighter,Exp Lane/Jungle,Charge/Burst,Atlas/Benedetta/Khufra/X.Borg,D
+111,Chip,47.01%,0.06%,13.08%,Support/Tank,Roam,Support/Crowd Control,Fanny/Xavier/Carmilla,B
+112,Franco,46.88%,2.09%,10.89%,Tank,Roam,Initiator/Control,Sun/Atlas/Johnson/Tigreal/Hanzo/X.Borg,A
+113,Nana,46.74%,1.46%,5.57%,Mage,Mid Lane,Poke/Burst,Hylos/Atlas/Akai/Gloo/Balmond,C
+114,Tigreal,46.54%,1.49%,9.37%,Tank,Roam,Crowd Control,Alice/X.Borg/Balmond,B
+115,Karina,46.44%,0.66%,5.22%,Assassin,Jungle,Finisher/Magic Damage,Alice/Granger/Lunox/Brody/Faramis,B
+116,Karrie,46.37%,0.57%,0.35%,Marksman,Gold Lane,Finisher/Damage,Sun/Argus/Rafaela/Diggie/Lolita,D
+117,Lesley,46.35%,1.94%,7.40%,Marksman/Assassin,Gold Lane,Finisher/Burst,Sun/Estes/Angela/Popol and Kupa,A
+118,Joy,45.96%,0.43%,2.51%,Assassin,Jungle,Chase/Damage,Cyclops/Alice/Moskov,B
+119,Selena,45.89%,0.90%,7.07%,Assassin/Mage,Mid Lane/Roam,Initiator/Finisher,Popol and Kupa/Wanwan/Gloo/Sun,B
+120,Mathilda,45.60%,0.27%,6.55%,Support/Assassin,Roam,Initiator/Guard,Esmeralda/Yve/Freya/Popol and Kupa/Alucard/Odette/Melissa/Chip,B
+121,Paquito,45.00%,0.24%,0.15%,Fighter/Assassin,Exp Lane,Chase/Damage,Barats/Phoveus/Alice/Khufra,D
+122,Chou,44.76%,1.18%,3.67%,Fighter,Exp Lane/Roam,Chase/Control,Phoveus/Esmeralda/Cyclops/Eudora/Lukas,B
+123,Claude,44.61%,0.73%,0.26%,Marksman,Gold Lane,Burst/Chase,Lesley,D
+124,Valentina,44.29%,0.12%,0.14%,Mage,Mid Lane,Burst/Finisher,Phoveus/Cyclops/Minsitthar/Faramis,D
+125,Martis,44.05%,0.37%,0.34%,Fighter,Jungle,Finisher/Charge,X.Borg/Novaria/Phoveus/Barats/Balmond/Minsitthar/Kaja,D
+126,Harith,43.64%,0.46%,0.27%,Mage,Gold Lane/Mid Lane,Chase/Damage,Popol and Kupa/Phoveus/Minsitthar/Freya,D
+127,Balmond,43.58%,0.42%,0.29%,Fighter,Jungle/Exp Lane,Damage/Regen,Fanny/Suyou/Ling/Freya/Yi Sun-shin/Cici,D
+128,Granger,43.35%,1.95%,9.95%,Marksman,Gold Lane,Burst/Finisher,Fanny/Ling/Mathilda/Joy,A
+129,Fanny,42.67%,0.69%,14.28%,Assassin,Jungle,Chase/Finisher,Bruno/Zilong/Eudora/Brody/Masha,A
