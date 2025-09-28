@@ -1,0 +1,31 @@
+# Mobile Legends Bang Bang Video Analysis Requirements
+
+# Computer Vision and Video Processing
+opencv-python==4.8.1.78
+numpy==1.24.3
+pillow==10.0.1
+
+# Data Analysis and Visualization
+pandas==2.0.3
+matplotlib==3.7.2
+seaborn==0.12.2
+plotly==5.17.0
+
+# Machine Learning (for future CV model integration)
+scikit-learn==1.3.0
+torch==2.0.1
+torchvision==0.15.2
+ultralytics==8.0.196  # For YOLO models
+
+# Utility Libraries
+pathlib2==2.3.7
+tqdm==4.66.1
+click==8.1.7
+
+# Optional: For advanced video processing
+moviepy==1.0.3
+ffmpeg-python==0.2.0
+
+# Optional: For web interface
+streamlit==1.28.1
+flask==2.3.3
