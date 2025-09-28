@@ -1,0 +1,9 @@
+MatchID,Round,Team,Side,Result,Kills,Deaths,Assists,Gold,Towers,Lord,Turtle,FirstBlood,FirstTower,Duration,TopDamage,TopTaken,TopHeal,TopCC,TopKDA
+1,1,Opponent,Blue,Win,25,12,58,65.2k,9,2,3,Yes,8:32,14:22,Joy (8/1/12),Esmeralda (32.4k),Kalea (12.1k),Zhuxin (45s),Joy (20.0)
+1,1,GKE,Red,Loss,12,25,32,52.8k,2,0,1,No,10:15,14:22,Granger (5/4/8),Gloo (28.7k),Angela (8.9k),Chou (38s),Granger (3.25)
+1,2,Opponent,Red,Win,28,9,62,68.5k,9,1,2,Yes,7:45,13:18,Joy (10/2/14),Hylos (34.1k),Kalea (13.8k),Hylos (51s),Joy (12.0)
+1,2,GKE,Blue,Loss,9,28,24,54.2k,2,0,1,No,9:10,13:18,Claude (4/5/6),Belerick (26.9k),Floryn (7.2k),Tigreal (42s),Claude (2.0)
+2,1,Opponent,Blue,Win,22,14,51,63.8k,8,1,2,Yes,8:15,15:05,Joy (7/3/15),Esmeralda (35.6k),Kalea (14.2k),Chou (49s),Joy (7.33)
+2,1,TO,Red,Loss,14,22,38,58.4k,3,0,1,No,9:30,15:05,Ling (6/5/9),Khufra (31.8k),Rafaela (10.1k),Khufra (56s),Ling (3.0)
+2,2,Opponent,Red,Win,30,11,65,72.1k,9,2,3,Yes,7:20,12:48,Joy (12/2/16),Esmeralda (38.2k),Kalea (15.6k),Kale (53s),Joy (14.0)
+2,2,TO,Blue,Loss,11,30,28,55.7k,1,0,0,No,10:05,12:48,Wanwan (5/6/7),Atlas (27.9k),Estes (9.8k),Atlas (47s),Wanwan (2.0)
