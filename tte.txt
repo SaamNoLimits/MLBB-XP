@@ -1,0 +1,156 @@
+Recommended Counter Picks
+Counter Effectiveness Scores8.5
+
+Higher scores indicate stronger counters against your selected enemy team
+Faramis
+Faramis
+15.6
+Role: Support, MageLane: Mid Lane
+Counters: Gloo
+Tier C
+Moskov
+Moskov
+7.6
+Role: MarksmanLane: Gold Lane
+Counters: Gloo
+Tier B
+Ruby
+Ruby
+7.2
+Role: FighterLane: Exp Lane
+Counters: Gloo
+Tier B
+Wanwan
+Wanwan
+6.6
+Role: MarksmanLane: Gold Lane
+Counters: Gloo
+Tier SS
+Fanny
+Fanny
+4.8
+Role: AssassinLane: Jungle
+Counters: Gloo
+Tier A
+Alice
+Alice
+2.1
+Role: Mage, TankLane: Exp Lane, Jungle
+Counters: Gloo
+Tier A
+Ling
+Ling
+0.3
+Role: AssassinLane: Jungle
+Counters: Gloo
+Tier C
+Masha
+Masha
+0.3
+Role: Fighter, TankLane: Exp Lane
+Counters: Gloo
+Tier B
+Recommended Counter Picks
+Counter Effectiveness Scores8.5
+
+Higher scores indicate stronger counters against your selected enemy team
+Ruby
+Ruby
+7.7
+Role: FighterLane: Exp Lane
+Counters: Argus
+Tier B
+Esmeralda
+Esmeralda
+7.0
+Role: Tank, MageLane: Exp Lane
+Counters: Argus
+Tier C
+Lapu-Lapu
+Lapu-Lapu
+5.8
+Role: FighterLane: Exp Lane
+Counters: Argus
+Tier A
+Barats
+Barats
+5.8
+Role: Tank, FighterLane: Jungle
+Counters: Argus
+Tier D
+Terizla
+Terizla
+4.7
+Role: Fighter, TankLane: Exp Lane
+Counters: Argus
+Tier C
+Uranus
+Uranus
+2.5
+Role: TankLane: Exp Lane
+Counters: Argus
+Tier A
+Mathilda
+Mathilda
+0.4
+Role: Support, AssassinLane: Roam
+Counters: Argus
+Tier B
+Valentina
+Valentina
+0.3
+Role: MageLane: Mid Lane
+Counters: Argus
+Tier D
+Recommended Counter Picks
+Counter Effectiveness Scores8.5
+
+Higher scores indicate stronger counters against your selected enemy team
+Ruby
+Ruby
+10.4
+Role: FighterLane: Exp Lane
+Counters: Sun
+Tier B
+Alucard
+Alucard
+8.8
+Role: Fighter, AssassinLane: Jungle
+Counters: Sun
+Tier S
+Aldous
+Aldous
+7.1
+Role: FighterLane: Exp Lane
+Counters: Sun
+Tier D
+Silvanna
+Silvanna
+6.7
+Role: FighterLane: Exp Lane
+Counters: Sun
+Tier D
+Melissa
+Melissa
+5.5
+Role: MarksmanLane: Gold Lane
+Counters: Sun
+Tier B
+Faramis
+Faramis
+1.2
+Role: Support, MageLane: Mid Lane
+Counters: Sun
+Tier C
+Kimmy
+Kimmy
+0.6
+Role: Marksman, MageLane: Gold Lane, Mid Lane
+Counters: Sun
+Tier A
+Natan
+Natan
+0.0
+Role: MarksmanLane: Gold Lane
+Counters: Sun
+Tier SS
